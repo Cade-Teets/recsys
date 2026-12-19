@@ -1,0 +1,7 @@
+.venv/
+venv/
+__pycache__/
+
+# Ignore all markdown files except the README
+*.md
+!README.md
